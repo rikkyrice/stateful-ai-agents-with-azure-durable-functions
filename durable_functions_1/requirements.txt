@@ -1,0 +1,8 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python 
+# azure-monitor-opentelemetry 
+
+azure-functions
+agent-framework-core==1.0.0b260128
+agent-framework-azurefunctions==1.0.0b260128
+agent-framework-durabletask==1.0.0b260130
